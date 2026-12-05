@@ -15,10 +15,11 @@ from app.entity.models.enrollment import Enrollments
 from app.entity.models.payment import Payments
 from app.entity.models.attendance import Attendance
 from app.entity.models.exam_result import ExamResults
+from app.entity.models.menu_category import MenuCategory
 
 __all__ = [
     'Schools', 'AcademicYears', 'Classes', 'Subjects', 'Users',
     'Exams', 'FeeStructures', 'Parents', 'Students', 'Teachers',
     'Invoices', 'Sections', 'StudentParents', 'Enrollments',
-    'Payments', 'Attendance', 'ExamResults',
+    'Payments', 'Attendance', 'ExamResults', 'MenuCategory'
 ]

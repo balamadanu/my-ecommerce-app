@@ -1,0 +1,36 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.git/
+.env
+tests/
+.env.docker
+backupSchema/
+
+This prevents unnecessary files and secrets from being copied into the Docker image.
+
+## Step 3.4: Update Docker Compose
+
+Open your existing `docker-compose.yml`.
+
+Keep your PostgreSQL service unchanged and add the following `api` service under `services`:
+
+<CodeBlock language="yaml" editable>
+  api:
+    build: .
+    container_name: school_api
+    restart: unless-stopped
+
+    ports:
+      - "8000:8000"
+
+    env_file:
+      - .env
+
+    environment:
+      DATABASE_URL: postgresql+psycopg://${DB_USER}:${DB_PASSWORD}@postgres:5432/${DB_NAME}
+
+    depends_on:
+      postgres:
+        condition: service_healthy
