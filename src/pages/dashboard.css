@@ -1,0 +1,80 @@
+
+.profile-dropdown {
+  position: relative;
+}
+
+.profile-trigger {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  color: inherit;
+  padding: 5px;
+}
+
+.profile-trigger small,
+.profile-menu-header small {
+  display: block;
+  color: #8992a5;
+  font-size: 12px;
+  margin-top: 3px;
+}
+
+.profile-menu {
+  position: absolute;
+  top: calc(100% + 15px);
+  right: 0;
+  width: 240px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+  border: 1px solid #edf0f5;
+  padding: 8px;
+  z-index: 1000;
+}
+
+.profile-menu-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+}
+
+.profile-menu button {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 11px 12px;
+  border: none;
+  background: transparent;
+  text-align: left;
+  border-radius: 6px;
+  color: #344054;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.profile-menu button:hover {
+  background: #f4f5f9;
+}
+
+.profile-menu button i {
+  font-size: 17px;
+}
+
+.profile-menu-divider {
+  height: 1px;
+  background: #edf0f5;
+  margin: 6px 0;
+}
+
+.profile-menu .logout-option {
+  color: #dc3545;
+}
+
+.profile-menu .logout-option:hover {
+  background: #fff1f1;
+}
